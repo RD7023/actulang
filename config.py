@@ -1,0 +1,1 @@
+OPENAI_API_KEY = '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'
